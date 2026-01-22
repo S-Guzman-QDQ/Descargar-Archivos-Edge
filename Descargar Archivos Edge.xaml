@@ -109,7 +109,7 @@
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <ui:LogMessage DisplayName="Init Log Message" sap:VirtualizedContainerService.HintSize="818,181" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Descargando archivos del navegador Edge&quot;]" />
-    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Application: msedge.exe" sap:VirtualizedContainerService.HintSize="818,2100" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" OpenMode="Never" ScopeGuid="68a6e58d-4021-4a4b-8205-105ea5ef55f4" Timeout="600" Version="V2">
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Application: msedge.exe" sap:VirtualizedContainerService.HintSize="818,2100" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" OpenMode="Never" ScopeGuid="68a6e58d-4021-4a4b-8205-105ea5ef55f4" Timeout="120" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
@@ -121,7 +121,7 @@
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <uix:NCheckState DisplayName="Check App State 'Guardar como'" sap:VirtualizedContainerService.HintSize="722,414" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="68a6e58d-4021-4a4b-8205-105ea5ef55f4" Timeout="600" Version="V3">
+            <uix:NCheckState DisplayName="Check App State 'Guardar como'" sap:VirtualizedContainerService.HintSize="722,414" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="68a6e58d-4021-4a4b-8205-105ea5ef55f4" Timeout="120" Version="V3">
               <uix:NCheckState.IfExists>
                 <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Guardar como'" sap:VirtualizedContainerService.HintSize="334,157" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="68a6e58d-4021-4a4b-8205-105ea5ef55f4" Version="V3">
                   <uix:NClick.Target>
